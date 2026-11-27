@@ -45,8 +45,5 @@ javac -d out src/*.java tests/*.java
 java -cp out SmokeTest
 ```
 
-## Team (as listed in the presentation)
-Ibrahim Walid Khan, Khadija Tul Kobra Keya, Sanjida Mahamud Sinty.
-
 ## Reconstruction notes
 Original art and game source were unavailable. Graphics are drawn using Java2D; controls, damage, map geometry and protocol are reconstruction choices. Accounts, purchases, progression, desert and winter maps were future concepts and are not implemented. The lab report contains Java practice exercises rather than game source. Compilation and automated simulation/UDP loopback tests were performed; graphical play and two-device LAN behavior have not been manually verified.
